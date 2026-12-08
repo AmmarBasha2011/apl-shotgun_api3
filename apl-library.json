@@ -1,0 +1,20 @@
+{
+  "name": "shotgun_api3",
+  "package": "shotgun_api3",
+  "version": "1.0.0",
+  "title": "مكتبة shotgun_api3 — مكتبة shotgun_api3 للغة APL للغة APL",
+  "description": "مكتبة shotgun_api3 للغة APL. كلمات عربية للغة APL تلف حزمة shotgun_api3.",
+  "entry": "shotgun_api3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shotgun_api3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shotgun_api3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shotgun_api3"
+}
