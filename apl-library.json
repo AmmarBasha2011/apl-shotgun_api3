@@ -3,7 +3,7 @@
  "package": "shotgun_api3",
  "version": "1.0.0",
  "title": "مكتبة shotgun_api3 للغة APL",
- "description": "مكتبة shotgun_api3 للغة APL. كلمات عربية للغة APL تلف حزمة shotgun_api3.",
+ "description": "إدارة إنتاج الأعمال الفنية بأسماء عربية: الكيانات والاستعلامات.",
  "entry": "shotgun_api3_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
